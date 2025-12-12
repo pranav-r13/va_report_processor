@@ -1,0 +1,10 @@
+# ignore host virtualenv(s) and other junk
+vareport/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.git
+.gitignore
+*.log
+*.sqlite3
